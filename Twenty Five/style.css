@@ -1,0 +1,95 @@
+@media (max-width: 600px) {
+    body {
+      background-color: #b398d1; 
+      color: rgb(90, 82, 73); 
+    }}
+
+/*The text and boxes are fully responsive to user making
+them bigger or smaller. Text will turn gray when minimized.*/
+
+body{
+    background-color: rgb(201, 201, 201); /*Background of site.*/
+    text-align: center;
+    padding-top: 20px;
+    font-family: "Osawald", sans-serif;
+   
+
+}
+/*This container applies to the first stanza.*/
+.container{
+    width:20%; /*Don't take up too much of page*/
+    max-width: 800px;
+    margin-left: 7%;
+    margin: 100px;
+    padding: 50px;
+    padding-top:20px ;
+    margin-top: 5%; /*Distance from author's name*/
+    background-color: rgb(198, 254, 195);
+    border-radius: 20px; 
+    text-align: left; 
+}
+
+/*Container applies to second stanza.*/
+.containertwo{
+    width:20%;
+    max-width: 800px;
+    margin: 500px;
+    margin-left: 7%;
+    margin-top: -80px;
+    bottom: auto;
+    padding:50px;
+    padding-top: 20px;
+    background-color: lightblue;
+    border-radius: 20px;
+    text-align: left;
+}
+
+
+/*Third stanza*/
+.thirdcontainer{
+    width:20%;
+    max-width: 800px;
+    margin: 500px;
+    margin-left: 7%;
+    margin-top:-480px ;
+    bottom: auto;
+    padding: 50px;
+    padding-top: 20px;
+    background-color: rgb(254, 254, 207);
+    border-radius: 20px;
+    text-align: left;
+}
+
+/*Fourth stanza*/
+.fourthcontainer{
+    width:20%;
+    max-width: 800px;
+    margin: 500px;
+    margin-left: 7%;
+    margin-top: -470px;
+    bottom: auto;
+    padding: 50px;
+    padding-top: 20px;
+    background-color: #b398d1;
+    border-radius: 20px;
+    text-align: left;
+}
+
+button {
+    background-color: #979ca2;
+    color: white; 
+    border: none; /* Hiding any auto styling */
+    border-radius: 5px; /* Making corner of button curved */
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+  
+  .button-container {
+   display: flex;
+   justify-content: center;
+   margin-top: -380px;
+   margin-bottom: 40px;
+  }
+  
+  button:hover {
+    background-color: #8b8888; }
